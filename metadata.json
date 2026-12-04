@@ -1,0 +1,6 @@
+{
+  "name": "TrustChain",
+  "description": "Smart Supply Chain Provenance & Compliance Verification platform for electronics manufacturing using SHA-256 cryptographic ledger hashing, QR code verification, and compliance auditing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
